@@ -2,3 +2,10 @@ server:
   port: 8090
   servlet:
     context-path: /lu-market/prd
+
+#Database
+spring:
+  datasource:
+    url: jdbc:postgresql:/localhost:5432/mylu-market
+    username: galdamezlu
+    password: Dante2002
